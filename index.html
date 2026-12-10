@@ -24,24 +24,24 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+body{font:16.5px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 .katex{font-size:1.08em}
 .wrap{max-width:1360px;margin:0 auto;padding:18px max(2.2vw,16px) 28px}
-h1{font:500 clamp(26px,3vw,34px)/1.08 Spectral,Georgia,serif;letter-spacing:-.01em;margin:0 0 4px;text-wrap:balance}
+h1{font:500 clamp(28px,3.2vw,38px)/1.08 Spectral,Georgia,serif;letter-spacing:-.01em;margin:0 0 4px;text-wrap:balance}
 .sub{color:var(--mut);margin:0 0 14px;max-width:92ch}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;align-items:stretch}
 .bot{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin-top:16px}
 .card{border:1px solid var(--rule);border-radius:8px;background:var(--bg);padding:12px 14px}
 .ctl{display:grid;gap:9px;align-content:start}
 .models{display:flex;flex-wrap:wrap;gap:5px}
-.models button{font:500 13.5px Inter,sans-serif;padding:5px 10px;min-height:32px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer}
+.models button{font:500 14.5px Inter,sans-serif;padding:5px 10px;min-height:32px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer}
 .models button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .models button:focus-visible,.row input:focus-visible,.chips button:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .row{display:grid;grid-template-columns:1.6em minmax(0,1fr) 5.6em;gap:10px;align-items:center}
-.row label{font-size:16px;text-align:center}
-.row .num{font:14px Inter,sans-serif;width:100%;padding:3px 7px;border:1px solid var(--rule);border-radius:5px;background:var(--bg);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.row label{font-size:17.5px;text-align:center}
+.row .num{font:15px Inter,sans-serif;width:100%;padding:3px 7px;border:1px solid var(--rule);border-radius:5px;background:var(--bg);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
 .row .chips{grid-column:2/4;display:flex;gap:5px;flex-wrap:wrap;margin-top:-6px}
-.chips button{font:12.5px Inter,sans-serif;padding:1px 7px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:4px;cursor:pointer}
+.chips button{font:13.5px Inter,sans-serif;padding:1px 7px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:4px;cursor:pointer}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:20px;margin:0;background:transparent;cursor:pointer}
 input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--rule)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border-radius:50%;background:var(--acc);border:2px solid var(--bg);box-shadow:0 0 0 1px var(--acc)}
@@ -50,28 +50,28 @@ input[type=range]::-moz-range-progress{height:3px;border-radius:2px;background:v
 input[type=range]::-moz-range-thumb{width:11px;height:11px;border-radius:50%;background:var(--acc);border:2px solid var(--bg);box-shadow:0 0 0 1px var(--acc)}
 input[type=range]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;border-top:1px solid var(--rule);padding-top:9px;margin-top:2px}
-.stat .k{color:var(--mut);font-size:14px;white-space:nowrap}
-.stat .v{font:600 19px Inter,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat .k{color:var(--mut);font-size:15px;white-space:nowrap}
+.stat .v{font:600 21px Inter,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 .stat.big .v{color:var(--acc)}
 .tbl{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
 th{font-weight:400;color:var(--mut);text-align:right;padding:2px 4px;border-bottom:1px solid var(--rule)}
 td{text-align:right;padding:2px 4px;white-space:nowrap;border-bottom:1px solid var(--rule)}
 th:first-child,td:first-child{text-align:left}
 .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .fig{position:relative;width:100%}
 .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:2px}
-.hd h2{font:500 18px Spectral,Georgia,serif;margin:0}
-.hd .note{font-size:13px;color:var(--mut)}
+.hd h2{font:500 20px Spectral,Georgia,serif;margin:0}
+.hd .note{font-size:14px;color:var(--mut)}
 .figw{position:relative}
 .pdot{position:absolute;left:0;top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--bg);pointer-events:none;display:none;z-index:5}
-.readout{position:absolute;top:12px;left:66px;font-size:12.5px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:none;z-index:5;background:var(--bg);padding:0 4px;border-radius:3px}
+.readout{position:absolute;top:12px;left:66px;font-size:13.5px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:none;z-index:5;background:var(--bg);padding:0 4px;border-radius:3px}
 .cbar{display:inline-flex;align-items:center;gap:5px}
 .cbar i{display:inline-block;width:72px;height:8px;border-radius:2px;background:linear-gradient(90deg,var(--g0),var(--g1),var(--g2))}
-select{font:13px Inter,sans-serif;padding:3px 6px;border:1px solid var(--rule);border-radius:5px;background:var(--bg);color:var(--ink)}
-.busy{font-size:12.5px;color:var(--mut);min-height:1.4em}
+select{font:14px Inter,sans-serif;padding:3px 6px;border:1px solid var(--rule);border-radius:5px;background:var(--bg);color:var(--ink)}
+.busy{font-size:13.5px;color:var(--mut);min-height:1.4em}
 #f3d,#fpr{height:540px}#fdisp{height:360px}
-.foot{color:var(--mut);font-size:13px;margin-top:12px;max-width:120ch}
+.foot{color:var(--mut);font-size:14px;margin-top:12px;max-width:120ch}
 @media(max-width:900px){.top,.bot{grid-template-columns:minmax(0,1fr)}#f3d{height:440px}#fpr{height:480px}}
 @media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:1.4em minmax(0,1fr) 5em}}
 </style>
@@ -457,8 +457,8 @@ function theme(){return{panel:col('--panel'),ink:col('--ink'),mut:col('--mut'),r
 const rgbA=c=>c.match(/[\d.]+/g).slice(0,3).map(Number);
 function gcol(T,f){const k=f<0.5?0:1,t=f<0.5?2*f:2*f-1,a=rgbA(T.g[k]),b=rgbA(T.g[k+1]);return`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')})`;}
 const gscale=T=>[[0,T.g[0]],[0.5,T.g[1]],[1,T.g[2]]];
-function baseLayout(T){return{paper_bgcolor:T.bg,plot_bgcolor:T.bg,font:{family:'Inter, system-ui, sans-serif',size:13.5,color:T.ink},margin:{l:56,r:14,t:10,b:46},showlegend:false,hoverlabel:{bgcolor:T.bg,bordercolor:T.rule,font:{color:T.ink}}};}
-const ax=(T,title,extra)=>Object.assign({title:{text:title,font:{family:TF,size:18}},gridcolor:T.rule,zerolinecolor:T.rule,linecolor:T.mut,ticks:'outside',tickcolor:T.mut,mirror:true,showline:true},extra||{});
+function baseLayout(T){return{paper_bgcolor:T.bg,plot_bgcolor:T.bg,font:{family:'Inter, system-ui, sans-serif',size:14.5,color:T.ink},margin:{l:56,r:14,t:10,b:46},showlegend:false,hoverlabel:{bgcolor:T.bg,bordercolor:T.rule,font:{color:T.ink}}};}
+const ax=(T,title,extra)=>Object.assign({title:{text:title,font:{family:TF,size:19.5}},gridcolor:T.rule,zerolinecolor:T.rule,linecolor:T.mut,ticks:'outside',tickcolor:T.mut,mirror:true,showline:true},extra||{});
 const sub=i=>String.fromCharCode(8321+i);
 function drawDisp(){const T=theme(),M=S.meta,tr=[],shapes=[];let kmin=-Math.PI,kmax=Math.PI,Emin=1e9,Emax=-1e9;
  const add=(xs,ys)=>{tr.push({x:xs,y:ys,mode:'lines',line:{color:T.ink,width:1.8},hoverinfo:'skip',xaxis:'x',yaxis:'y'});ys.forEach(y=>{if(Number.isFinite(y)){Emin=Math.min(Emin,y);Emax=Math.max(Emax,y);}});};
@@ -475,7 +475,7 @@ function drawDisp(){const T=theme(),M=S.meta,tr=[],shapes=[];let kmin=-Math.PI,k
  tr.push({x:rho.map(r=>Math.min(r,rmax*1.2)),y:Es,mode:'lines',line:{color:T.ink,width:1.5},xaxis:'x2',yaxis:'y',hovertemplate:'E = %{y:.3f}<br>ρ = %{x:.3f}<extra></extra>',fill:'tozerox',fillcolor:T.panel});
  M.stat.forEach((s,i)=>{const c=T.s[i%4],ksl=s.pair?[s.k,-s.k]:(s.k===0?[0]:[s.k,-s.k]);
   tr.push({x:S.model==='free'?[0]:ksl,y:ksl.map(()=>s.E),mode:'markers+text',marker:{size:11,color:c,line:{color:T.bg,width:2},symbol:s.type==='infl'?'diamond':'circle'},
-   text:S.model==='free'||s.k===0?[`${i+1}`]:ksl.map((k,j)=>j===0?`${i+1}`:''),textposition:s.type==='max'?'top center':'bottom center',textfont:{color:T.ink,size:14},
+   text:S.model==='free'||s.k===0?[`${i+1}`]:ksl.map((k,j)=>j===0?`${i+1}`:''),textposition:s.type==='max'?'top center':'bottom center',textfont:{color:T.ink,size:15},
    hovertemplate:`s = ${i+1}<br>k = %{x:.4f}<br>E = %{y:.4f}<br>d<sub>s</sub> = ${s.d.toFixed(3)}<extra></extra>`,xaxis:'x',yaxis:'y',cliponaxis:false});
   shapes.push({type:'line',xref:'x2 domain',x0:0,x1:1,yref:'y',y0:s.E,y1:s.E,line:{color:c,width:1.6,dash:'dash'}});});
  const L=baseLayout(T);Object.assign(L,{shapes,margin:{l:54,r:12,t:8,b:48},
@@ -509,21 +509,21 @@ function draw3D(){const r=S.res;if(!r)return;const T=theme(),M=S.meta,win=S.axis
   tr.push({type:'scatter3d',mode:'lines',x:lx,y:lp.map(p=>p.z[0]),z:lp.map(p=>p.z[1]),line:{color:c,width:4,dash:'dash'},hoverinfo:'skip'});
   tr.push({type:'scatter3d',mode:'lines',x:[xm,xm],y:[A,-A],z:[-A,-A],line:{color:c,width:5,dash:'dash'},hoverinfo:'skip'});labs.push({x:xm,t:`θ${sub(i)}`});});
  /* all theta_s labels at the far end of their floor marks; neighbours closer than ~0.15 pi step inward */
- labs.sort((a,b)=>a.x-b.x);labs.forEach((l,j)=>{l.k=j>0&&l.x-labs[j-1].x<0.5?(labs[j-1].k+1)%3:0;});
- if(labs.length)tr.push({type:'scatter3d',mode:'text',x:labs.map(l=>l.x),y:labs.map(l=>A*(1-0.3*l.k)),z:labs.map(()=>-A),text:labs.map(l=>l.t),textposition:'top center',textfont:{family:TF,color:T.ink,size:17},hoverinfo:'skip'});
+ labs.sort((a,b)=>a.x-b.x);labs.forEach((l,j)=>{l.k=j>0&&l.x-labs[j-1].x<0.5?(labs[j-1].k+1)%2:0;});
+ if(labs.length)tr.push({type:'scatter3d',mode:'text',x:labs.map(l=>l.x),y:labs.map(l=>A*(1-0.6*l.k)),z:labs.map(()=>-A),text:labs.map(l=>l.t),textposition:'top center',textfont:{family:TF,color:T.ink,size:18.5},hoverinfo:'skip'});
  tr.push({type:'scatter3d',mode:'markers',x:[],y:[],z:[],marker:{size:5,color:T.ink},hoverinfo:'skip'});S.hov3=tr.length-1;
  const L=baseLayout(T);L.margin={l:0,r:0,t:0,b:0};L.uirevision='keep';
- const a3=(t,o)=>Object.assign({title:{text:t,font:{family:TF,size:18}},gridcolor:T.rule,zerolinecolor:T.mut,linecolor:T.mut,showbackground:false,tickfont:{size:12}},o||{});
+ const a3=(t,o)=>Object.assign({title:{text:t,font:{family:TF,size:19.5}},gridcolor:T.rule,zerolinecolor:T.mut,linecolor:T.mut,showbackground:false,tickfont:{size:13}},o||{});
  const xa=win?a3('sgn(<i>θ</i> − <i>θ<sub>s</sub></i>) <i>u<sub>s</sub></i>',{showbackground:true,backgroundcolor:T.panel,tickvals:[-4,-3,-2,-1,0,1,2,3,4].map(p=>p===0?0:Math.sign(p)*Math.log10(1+Math.pow(10,Math.abs(p)))),ticktext:['−10⁴','−10³','−10²','−10','0','10','10²','10³','10⁴'],range:xl})
   :a3('<i>θ</i>',{showbackground:true,backgroundcolor:T.panel,range:xl,tickvals:[0,Math.PI/2,Math.PI,3*Math.PI/2,2*Math.PI],ticktext:['0','π/2','π','3π/2','2π']});
  const tk=A<=0.3?0.1:A<=0.75?0.25:0.5;
  /* Re and Im labels drawn by hand on the theta = 0 wall, as in the paper's figure: Im on its left edge, Re on its top edge */
  const yv=[];for(let v=-Math.floor(A/tk+1e-9)*tk;v<=A+1e-9;v+=tk)yv.push(Math.round(v*1e6)/1e6);
- const fmt=v=>v<0?'−'+(-v):String(v),fT={family:'Inter, system-ui, sans-serif',size:12,color:T.ink},xe=xl[0],fA={family:TF,size:17,color:T.ink};
+ const fmt=v=>v<0?'−'+(-v):String(v),fT={family:'Inter, system-ui, sans-serif',size:13,color:T.ink},xe=xl[0],fA={family:TF,size:18.5,color:T.ink};
  const reAnn=yv.map(v=>({x:xe,y:-A,z:v,text:fmt(v),showarrow:false,xanchor:'right',yanchor:'middle',xshift:-7,font:fT}))
   .concat(yv.map(v=>({x:xe,y:v,z:A,text:fmt(v),showarrow:false,xanchor:'center',yanchor:'bottom',yshift:5,font:fT})))
-  .concat([{x:xe,y:-A,z:0,text:'Im[<i>φ̃</i>(<i>e<sup>iθ</sup></i>)]',showarrow:false,textangle:-90,xanchor:'right',yanchor:'middle',xshift:-36,font:fA},
-   {x:xe,y:0,z:A,text:'Re[<i>φ̃</i>(<i>e<sup>iθ</sup></i>)]',showarrow:false,xanchor:'center',yanchor:'bottom',yshift:24,font:fA}]);
+  .concat([{x:xe,y:-A,z:0,text:'Im[<i>φ̃</i>(<i>e<sup>iθ</sup></i>)]',showarrow:false,textangle:-90,xanchor:'right',yanchor:'middle',xshift:-40,font:fA},
+   {x:xe,y:0,z:A,text:'Re[<i>φ̃</i>(<i>e<sup>iθ</sup></i>)]',showarrow:false,xanchor:'center',yanchor:'bottom',yshift:26,font:fA}]);
  L.scene={uirevision:'keep',dragmode:'turntable',xaxis:xa,yaxis:a3('',{range:[-A,A],dtick:tk,showticklabels:false}),zaxis:a3('',{range:[-A,A],dtick:tk,showticklabels:false}),aspectmode:'manual',aspectratio:{x:2,y:1,z:1},annotations:reAnn,
   camera:cam3()};
  const el=$('f3d');Plotly.react(el,tr,L,CFG3);
@@ -531,7 +531,7 @@ function draw3D(){const r=S.res;if(!r)return;const T=theme(),M=S.meta,win=S.axis
 function drawProj(){const r=S.res;if(!r)return;const T=theme(),M=S.meta,tr=[],ann=[],A=scaleA();
  M.stat.forEach((s,i)=>{if(!(s.d<2)||!s.R)return;const c=T.s[i%4],lp=loopPts(s);
   tr.push({x:lp.map(p=>p.z[0]),y:lp.map(p=>p.z[1]),mode:'lines',fill:'toself',fillcolor:c.replace('rgb(','rgba(').replace(')',',0.10)'),line:{color:c,width:2,dash:'dash'},hoverinfo:'skip'});
-  const R=s.R,m=Math.hypot(R[0],R[1]);if(m>1e-3){const same=ann.filter(a=>Math.abs(a.x-R[0])<1e-6&&Math.abs(a.y-R[1])<1e-6).length,sg=R[0]>=0?1:-1;ann.push({x:R[0],y:R[1],text:`${i+1}`,showarrow:false,xshift:sg*(12+12*same),yshift:8,font:{size:14.5,color:T.ink}});}});
+  const R=s.R,m=Math.hypot(R[0],R[1]);if(m>1e-3){const same=ann.filter(a=>Math.abs(a.x-R[0])<1e-6&&Math.abs(a.y-R[1])<1e-6).length,sg=R[0]>=0?1:-1;ann.push({x:R[0],y:R[1],text:`${i+1}`,showarrow:false,xshift:sg*(12+12*same),yshift:8,font:{size:15.5,color:T.ink}});}});
  // exact curve, split into short runs so its colour can follow theta as in the 3D plot
  const NB=96,n=r.th.length;S.prFirst=tr.length;let i0=0;
  const bin=i=>Math.min(NB-1,Math.floor(((r.th[i]%(2*Math.PI))+2*Math.PI)%(2*Math.PI)/(2*Math.PI)*NB));
