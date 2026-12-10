@@ -448,7 +448,7 @@ function fillTable(){const st=S.meta.stat;
 const CFG={displaylogo:false,responsive:true,modeBarButtonsToRemove:['toImage','sendDataToCloud','lasso2d','select2d','autoScale2d','resetCameraLastSave3d','hoverClosest3d','toggleSpikelines','hoverCompareCartesian','hoverClosestCartesian']};
 /* default view, tuned for a 706 x 540 plot; pulled back when the plot is narrower */
 function camDef(){const g=document.getElementById('f3d'),w=(g&&g.clientWidth)||706,h=(g&&g.clientHeight)||540,k=Math.max(1,1.4*h/w);
- return{eye:{x:1.44*k,y:-1.86*k,z:0.76*k},center:{x:-0.06,y:-0.04,z:-0.14},up:{x:0,y:0,z:1}};}
+ return{eye:{x:1.37*k,y:-1.77*k,z:0.72*k},center:{x:-0.06,y:-0.04,z:-0.25},up:{x:0,y:0,z:1}};}
 function cam3(){const g=document.getElementById('f3d'),sc=g&&g._fullLayout&&g._fullLayout.scene&&g._fullLayout.scene._scene;if(sc&&sc.getCamera){const c=sc.getCamera();return{eye:c.eye,center:c.center,up:c.up};}return camDef();}
 const CFG3=Object.assign({},CFG,{scrollZoom:false,modeBarButtonsToRemove:CFG.modeBarButtonsToRemove.concat(['resetCameraDefault3d']),
  modeBarButtonsToAdd:[{name:'Reset view',icon:Plotly.Icons.home,click:gd=>Plotly.relayout(gd,{'scene.camera':camDef()})}]});
